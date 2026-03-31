@@ -1,5 +1,10 @@
 # 💫 About Me:
-I’m currently working on : <br>Building strong fundamentals in Data Structures & Algorithms while developing real-world projects in Web Development and AI/ML<br>I’m looking to collaborate on : <br>Open-source projects, beginner-friendly AI/ML builds, and anything that pushes me to grow as a developer<br>I’m looking for help with : <br>Improving problem-solving speed and understanding system design fundamentals<br>I’m currently learning : <br>Python, DSA (LeetCode-style), Web Development, and gradually exploring Machine Learning<br>Ask me about : <br>How I stay consistent daily and improve steadily from average to above-average in tech skills<br> Fun fact : <br>I focus on compounding skills and depth, aiming to reach a level where I can contribute to high-impact, global-scale tech
+I’m currently working on : <br>Building strong fundamentals in Data Structures & Algorithms while developing real-world projects in Web Development and AI/ML<br>
+I’m looking to collaborate on : <br>Open-source projects, beginner-friendly AI/ML builds, and anything that pushes me to grow as a developer<br>
+I’m looking for help with : <br>Improving problem-solving speed and understanding system design fundamentals<br>
+I’m currently learning : <br>Python, DSA (LeetCode-style), Web Development, and gradually exploring Machine Learning<br>
+Ask me about : <br>How I stay consistent daily and improve steadily from average to above-average in tech skills<br>
+Fun fact : <br>I focus on compounding skills and depth, aiming to reach a level where I can contribute to high-impact, global-scale tech
 
 
 ## 🌐 Socials:
